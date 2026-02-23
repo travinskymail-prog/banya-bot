@@ -41,8 +41,8 @@ async function getSalesforceToken() {
         sfInstanceUrl = res.data.instance_url;
         console.log('Salesforce token obtained');
     } catch (err) {
-        console.error('Error getting Salesforce token:', err.response?.data || err.message);
-    }
+    console.error('Salesforce TOKEN ERROR FULL:', err.response?.data || err.message);
+}
 }
 
 // Проверка работы сервера
